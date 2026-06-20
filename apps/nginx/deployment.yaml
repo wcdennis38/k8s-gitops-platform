@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: nginx:latest
+        image: 150460248370.dkr.ecr.us-east-1.amazonaws.com/nginx-app:latest
         ports:
         - containerPort: 80
